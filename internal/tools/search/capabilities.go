@@ -35,6 +35,11 @@ var capabilities = map[Kind]Capabilities{
 	// for topic=news, and asking for that topic would narrow a research query to
 	// news. Confirmed against recorded responses — the key is absent, not empty.
 	KindTavily: {PageContent: true, PublicationDates: false},
+
+	// publishedDate when the contributing engine supplies one (parsed by
+	// parseSearxngDate); snippets only, so pages are fetched and the extractor
+	// can still read a date the engine left out.
+	KindSearxng: {PageContent: false, PublicationDates: true},
 }
 
 // CapabilitiesOf reports what a provider supplies. An unknown provider claims
