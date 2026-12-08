@@ -19,7 +19,7 @@
       # A binary should be able to say which source built it. The tag is the
       # authority; the flake appends the revision so a build from an untagged
       # commit is not silently reported as the tag.
-      baseVersion = "0.1.0";
+      baseVersion = "0.3.0";
       version =
         baseVersion
         +

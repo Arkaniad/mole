@@ -10,7 +10,7 @@
   stdenv,
   # Version reported by `mole version`. The flake passes the tag plus the
   # revision so a store path and the binary inside it cannot disagree.
-  version ? "0.1.0",
+  version ? "0.3.0",
 }:
 
 buildGoModule (finalAttrs: {
